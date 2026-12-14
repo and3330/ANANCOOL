@@ -1,1 +1,0 @@
-General Manager, please have the Social Data Analyst use Zernio to read the post stats for the last 7 days on [platform] (reach, engagement, comments, clicks), and use zernio-analytics-report to write a report: the 3 best posts, the 3 worst posts, and possible reasons. Only use the numbers Zernio shows. Don't estimate.
