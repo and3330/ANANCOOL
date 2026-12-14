@@ -1,0 +1,1 @@
+Please list the sales emails on the approval list for me: company, email address, subject. I'll reply to each one with "Approve", "Change it to…" or "Don't send".

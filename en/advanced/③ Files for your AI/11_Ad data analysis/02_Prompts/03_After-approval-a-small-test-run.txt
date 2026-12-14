@@ -1,0 +1,1 @@
+OK, do a small test run first: at most 20 currently running ads per competitor. When done, report the actual cost, and put the results into a table: competitor, main points of the ad copy, image / video type, call-to-action button, start date, platforms, and the landing page it links to.

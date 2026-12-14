@@ -1,0 +1,1 @@
+I've installed Node.js and FFmpeg. Please walk me through creating a HyperFrames project called my-video, run preview to check it previews, then render a 5-second test video. Again, give me one command at a time and I'll paste the result back.

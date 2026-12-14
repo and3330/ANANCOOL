@@ -1,0 +1,1 @@
+Approved. Please turn the voice-over lines into a voice-over script and let me check the wording. Once confirmed, use ElevenLabs and the voice I picked to make the voice-over (if I want to use my own voice, I'll give you my recording). Give me a 10-second sample first, and only make the full version if it's OK.

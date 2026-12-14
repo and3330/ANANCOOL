@@ -1,0 +1,1 @@
+When the video is done, list: the video length, which voice was used, which footage, and what might need changing. Don't publish or schedule it yet. Wait until I say "OK".

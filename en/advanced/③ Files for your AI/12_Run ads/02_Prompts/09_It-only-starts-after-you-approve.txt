@@ -1,0 +1,1 @@
+I approve: daily budget [amount], running for [number of] days. Please turn it on. From now on, report the spend and results every day, and pause it immediately if it goes over the limit.

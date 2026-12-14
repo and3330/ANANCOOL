@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>[Company name] Data Town</title>
+<style>
+body{font-family:system-ui,-apple-system,"Noto Sans TC",sans-serif;margin:0;background:#f6f7fb;color:#222}
+header{background:#2b3a67;color:#fff;padding:14px 18px;display:flex;justify-content:space-between;align-items:center}
+main{padding:16px;max-width:1100px;margin:auto}
+.card{background:#fff;border-radius:10px;padding:14px;margin-bottom:14px;box-shadow:0 1px 3px #0001}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{border-bottom:1px solid #eee;padding:6px;text-align:left;vertical-align:top}
+button,input{font-size:15px;padding:6px 10px}.muted{color:#888}
+</style>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+<header><b>[Company name] Data Town</b><span id="who"></span></header>
+<main>
+  <div class="card" id="login" style="display:none">
+    <p>Type the boss's email, then click the link in the email to log in.</p>
+    <input id="email" type="email" placeholder="you@example.com"> <button onclick="sendLink()">Send login link</button>
+    <p id="msg" class="muted"></p>
+  </div>
+  <div id="panels" style="display:none"></div>
+</main>
+<script>
+// Only the public anon key goes here. Never put the service role or any admin key here.
+const sb = supabase.createClient('[SUPABASE_URL]', '[SUPABASE_ANON_KEY]');
+const PANELS = [
+  ['pending_approvals','Waiting for the boss',['created_at','asked_by','item','deadline','status']],
+  ['drafts','Drafts',['created_at','dept','author','title','url','status']],
+  ['schedule_items','Post schedule',['scheduled_at','platform','topic','status']],
+  ['reply_approvals','Replies waiting for approval',['created_at','platform','kind','original_text','draft_reply','status']],
+  ['todos','To-dos',['due_date','title','priority','status']],
+  ['agent_activity','Work log',['created_at','from_agent','to_agent','task','status']],
+  ['social_metrics','Social stats',['metric_date','platform','followers','impressions','engagement','ad_spend']],
+  ['staff','Staff list',['title','dept','reports_to']]
+];
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+async function sendLink(){
+  const email = document.getElementById('email').value.trim();
+  const { error } = await sb.auth.signInWithOtp({ email, options:{ emailRedirectTo: location.origin + location.pathname, shouldCreateUser:true } });
+  document.getElementById('msg').textContent = error ? ('Failed: ' + error.message) : 'Sent. Please click the link in your email.';
+}
+async function render(){
+  const { data:{ session } } = await sb.auth.getSession();
+  if(!session){ document.getElementById('login').style.display='block'; return; }
+  document.getElementById('who').innerHTML = esc(session.user.email) + ' <button onclick="sb.auth.signOut().then(()=>location.reload())">Log out</button>';
+  const box = document.getElementById('panels'); box.style.display='block';
+  for(const [t,label,cols] of PANELS){
+    const orderCol = cols[0];
+    const { data, error } = await sb.from(t).select(cols.join(',')).order(orderCol,{ascending:false}).limit(20);
+    let html = `<div class="card"><h3>${label}</h3>`;
+    if(error) html += `<p class="muted">No permission, or reading failed</p>`;
+    else if(!data.length) html += `<p class="muted">No data yet</p>`;
+    else html += '<table><tr>' + cols.map(c=>`<th>${c}</th>`).join('') + '</tr>' + data.map(r=>'<tr>'+cols.map(c=> c==='url' && r[c] ? `<td><a href="${esc(r[c])}" target="_blank">Open</a></td>` : `<td>${esc(r[c])}</td>`).join('')+'</tr>').join('') + '</table>';
+    box.insertAdjacentHTML('beforeend', html + '</div>');
+  }
+}
+render();
+</script>
+</body>
+</html>

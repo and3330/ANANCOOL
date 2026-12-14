@@ -1,0 +1,365 @@
+# Skill × role × platform map
+
+> 👉 **How to use this file**: work from top to bottom, one part at a time. When you see "📋 Copy all of this", copy **everything** in the box and paste it to Grok Bot. When you see ☐, tick the items one by one.
+
+> Version: v1.6 (2026-12-01). Based on who each skill is "for" and the platforms named inside it.
+"Platform" column: **Required** = can't be used without it; **Optional** = switches to manual mode without it; "—" = only uses Grok Bot itself.
+"Everyone" = every employee gets it (town-register, deliverable-handoff, kb-lookup-writeback).
+
+
+---
+
+## ⭐ 1. The 44 skills
+
+- 🟦 **1. grokbot-onboarding**
+  - Batch: 1
+  - Skill: grokbot-onboarding
+  - Given to: General Manager
+  - Platform needed: —
+- 🟦 **2. org-builder**
+  - Batch: 1
+  - Skill: org-builder
+  - Given to: General Manager
+  - Platform needed: —
+- 🟦 **3. connection-checklist**
+  - Batch: 1
+  - Skill: connection-checklist
+  - Given to: General Manager
+  - Platform needed: Lists each platform (the buyer connects them)
+- 🟦 **4. social-town-setup**
+  - Batch: 1
+  - Skill: social-town-setup
+  - Given to: General Manager
+  - Platform needed: **Required**: Supabase, Vercel (flow 8)
+- 🟦 **5. town-register**
+  - Batch: 1
+  - Skill: town-register
+  - Given to: Everyone
+  - Platform needed: **Required**: Supabase (before Data Town exists, keep it in memory)
+- 🟦 **6. gm-dispatch-rules**
+  - Batch: 1
+  - Skill: gm-dispatch-rules
+  - Given to: General Manager
+  - Platform needed: —
+- 🟦 **7. request-ticket-routing**
+  - Batch: 1
+  - Skill: request-ticket-routing
+  - Given to: General Manager, every VP, Planning Lead, Customer Service Lead
+  - Platform needed: —
+- 🟦 **8. chat-request-intake**
+  - Batch: 1
+  - Skill: chat-request-intake
+  - Given to: General Manager
+  - Platform needed: Optional: Slack (or another chat tool such as a LINE group)
+- 🟦 **9. deliverable-handoff**
+  - Batch: 1
+  - Skill: deliverable-handoff
+  - Given to: Everyone
+  - Platform needed: Optional: Google Drive
+- 🟦 **10. kb-lookup-writeback**
+  - Batch: 1
+  - Skill: kb-lookup-writeback
+  - Given to: Everyone
+  - Platform needed: **Required**: Notion (or Obsidian, pick one)
+- 🟦 **11. company-okr**
+  - Batch: 1
+  - Skill: company-okr
+  - Given to: General Manager, every VP
+  - Platform needed: —
+- 🟦 **12. approval-queue**
+  - Batch: 1
+  - Skill: approval-queue
+  - Given to: General Manager, Personal Assistant
+  - Platform needed: **Required**: Supabase (from flow 8); in flows 4–7 use the Notion "Approval list" page
+- 🟦 **13. daily-report**
+  - Batch: 1
+  - Skill: daily-report
+  - Given to: General Manager
+  - Platform needed: Optional: Supabase (from flow 8); before that, built from chats and Notion
+- 🟦 **14. finance-admin-basic**
+  - Batch: 2
+  - Skill: finance-admin-basic
+  - Given to: Finance & Admin Assistant
+  - Platform needed: Optional: Google Sheets or Supabase
+- 🟦 **15. marketing-copy-style**
+  - Batch: 2
+  - Skill: marketing-copy-style
+  - Given to: Every platform writer, VP of Marketing
+  - Platform needed: Optional: Notion (stores the style card)
+- 🟦 **16. social-writer-workflow**
+  - Batch: 2
+  - Skill: social-writer-workflow
+  - Given to: Every platform writer
+  - Platform needed: **Required**: Notion/Obsidian (voice card)
+- 🟦 **17. social-knowledge-carousel**
+  - Batch: 2
+  - Skill: social-knowledge-carousel
+  - Given to: Idea Finder, every platform writer, Graphic Designer
+  - Platform needed: Lays out images with HTML; Optional: Atlas Cloud
+- 🟦 **18. threads-controversy-writer**
+  - Batch: 2
+  - Skill: threads-controversy-writer
+  - Given to: Threads Writer
+  - Platform needed: **Required**: Threads; Optional: Apify (without it, paste popular posts by hand)
+- 🟦 **19. comment-keyword-funnel**
+  - Batch: 2
+  - Skill: comment-keyword-funnel
+  - Given to: Inbox Manager
+  - Platform needed: **Required**: Zernio + social accounts
+- 🟦 **20. post-registration**
+  - Batch: 2
+  - Skill: post-registration
+  - Given to: Every platform scheduler
+  - Platform needed: **Required**: Notion/Obsidian (post log)
+- 🟦 **21. zernio-social-scheduling**
+  - Batch: 2
+  - Skill: zernio-social-scheduling
+  - Given to: Every platform scheduler, Meta Posting Specialist
+  - Platform needed: **Required**: Zernio + social accounts
+- 🟦 **22. zernio-inbox-care**
+  - Batch: 2
+  - Skill: zernio-inbox-care
+  - Given to: Inbox Manager, Customer Service Lead
+  - Platform needed: **Required**: Zernio + social accounts
+- 🟦 **23. zernio-analytics-report**
+  - Batch: 2
+  - Skill: zernio-analytics-report
+  - Given to: Social Data Analyst
+  - Platform needed: **Required**: Zernio
+- 🟦 **24. zernio-ads-launch**
+  - Batch: 2
+  - Skill: zernio-ads-launch
+  - Given to: Ads Specialist
+  - Platform needed: **Required**: Zernio + Facebook ad account (uses 1 Zernio account slot)
+- 🟦 **25. market-development**
+  - Batch: 3
+  - Skill: market-development
+  - Given to: VP of Business Development, Business Development Specialist, (optional) Product Line Team
+  - Platform needed: Optional: Zernio, Google Sheets
+- 🟦 **26. sales-script**
+  - Batch: 3
+  - Skill: sales-script
+  - Given to: Business Development Specialist, Planning Lead
+  - Platform needed: —
+- 🟦 **27. academic-columnist**
+  - Batch: 3
+  - Skill: academic-columnist
+  - Given to: Planning Lead, every platform writer
+  - Platform needed: —
+- 🟦 **28. short-video-script**
+  - Batch: 3
+  - Skill: short-video-script
+  - Given to: Short Video Script Writer
+  - Platform needed: —
+- 🟦 **29. short-video-editing-workflow**
+  - Batch: 3
+  - Skill: short-video-editing-workflow
+  - Given to: Short video team (4 people)
+  - Platform needed: Optional: ElevenLabs or your own voice; advanced: Remotion/HyperFrames; Optional: HeyGen
+- 🟦 **30. shot-script-director**
+  - Batch: 4
+  - Skill: shot-script-director
+  - Given to: Storyboard Director
+  - Platform needed: —
+- 🟦 **31. prompt-master-text-to-video**
+  - Batch: 4
+  - Skill: prompt-master-text-to-video
+  - Given to: Motion Prompt Engineer
+  - Platform needed: — (writes prompts; connect Atlas Cloud/HeyGen only to really make videos)
+- 🟦 **32. prompt-master-image-to-video**
+  - Batch: 4
+  - Skill: prompt-master-image-to-video
+  - Given to: Motion Prompt Engineer
+  - Platform needed: Same as above
+- 🟦 **33. prompt-master-video-continuity**
+  - Batch: 4
+  - Skill: prompt-master-video-continuity
+  - Given to: Motion Prompt Engineer
+  - Platform needed: Same as above
+- 🟦 **34. prompt-master-short-video**
+  - Batch: 4
+  - Skill: prompt-master-short-video
+  - Given to: Short Video Script Writer
+  - Platform needed: —
+- 🟦 **35. ai-short-drama-director**
+  - Batch: 4
+  - Skill: ai-short-drama-director
+  - Given to: Planning Lead, Storyboard Director
+  - Platform needed: —
+- 🟦 **36. screenwriter-architect**
+  - Batch: 4
+  - Skill: screenwriter-architect
+  - Given to: Planning Lead
+  - Platform needed: —
+- 🟦 **37. script-doctor-architect**
+  - Batch: 4
+  - Skill: script-doctor-architect
+  - Given to: Planning Lead
+  - Platform needed: —
+- 🟦 **38. character-bible-generator**
+  - Batch: 4
+  - Skill: character-bible-generator
+  - Given to: Planning Lead, Short Video Script Writer
+  - Platform needed: —
+- 🟦 **39. product-visual-architect**
+  - Batch: 4
+  - Skill: product-visual-architect
+  - Given to: Graphic Designer, Product Script Writer
+  - Platform needed: — (writes prompts; for images, Optional: Atlas Cloud)
+- 🟦 **40. ecommerce-detail-page-six-images**
+  - Batch: 4
+  - Skill: ecommerce-detail-page-six-images
+  - Given to: Product Page Designer (flow 10)
+  - Platform needed: An image tool
+
+- 🟦 **42. 5**
+  - 5: 5
+  - lead-finder: outreach-email-draft
+  - Business Development Assistant (flow 7): Business Development Assistant
+  - **Required**: Apify, Notion: **Required**: Notion; emails go out through Resend
+- 🟦 **43. 5**
+  - 5: 5
+  - lead-finder: follow-up-sequence
+  - Business Development Assistant (flow 7): Business Development Assistant
+  - **Required**: Apify, Notion: **Required**: Resend; reading replies needs your mailbox connected
+- 🟦 **44. 5**
+  - 5: 5
+  - lead-finder: atlas-post-image
+  - Business Development Assistant (flow 7): Idea Finder, every platform writer, Graphic Designer (flow 5)
+  - **Required**: Apify, Notion: **Required**: Atlas Cloud
+
+Number per batch: batch 1 = 13, batch 2 = 11, batch 3 = 5, batch 4 = 11, batch 5 = 4, total 44.
+
+
+---
+
+## ⭐ 2. Which skills each role gets (paste this in flow 3)
+
+Everyone: town-register, deliverable-handoff, kb-lookup-writeback (not repeated in the table below).
+
+- 🟦 **General Manager**
+  - Its own skills: grokbot-onboarding, org-builder, connection-checklist, social-town-setup, gm-dispatch-rules, request-ticket-routing, chat-request-intake, company-okr, approval-queue, daily-report
+  - Platforms this role must be able to use: Supabase, Vercel, Notion; Optional: Slack
+- 🟦 **Personal Assistant**
+  - Its own skills: approval-queue
+  - Platforms this role must be able to use: Supabase
+- 🟦 **Governance Reviewer**
+  - Its own skills: (only the skills for everyone)
+  - Platforms this role must be able to use: Supabase
+- 🟦 **VP of Marketing**
+  - Its own skills: request-ticket-routing, company-okr, marketing-copy-style
+  - Platforms this role must be able to use: Notion, Zernio (for stats)
+- 🟦 **VP of Business Development**
+  - Its own skills: request-ticket-routing, company-okr, market-development
+  - Platforms this role must be able to use: Optional: Zernio, Google Sheets
+- 🟦 **VP of Admin**
+  - Its own skills: request-ticket-routing, company-okr
+  - Platforms this role must be able to use: Supabase
+- 🟦 **Idea Finder**
+  - Its own skills: social-knowledge-carousel, atlas-post-image
+  - Platforms this role must be able to use: Atlas Cloud
+- 🟦 **Social Data Analyst**
+  - Its own skills: zernio-analytics-report
+  - Platforms this role must be able to use: Zernio
+- 🟦 **Inbox Manager**
+  - Its own skills: comment-keyword-funnel, zernio-inbox-care
+  - Platforms this role must be able to use: Zernio
+- 🟦 **[Platform] Writer**
+  - Its own skills: marketing-copy-style, social-writer-workflow, social-knowledge-carousel, academic-columnist, atlas-post-image; the Threads Writer also gets threads-controversy-writer
+  - Platforms this role must be able to use: Notion; Threads Writer Optional: Apify
+- 🟦 **[Platform] Scheduler**
+  - Its own skills: post-registration, zernio-social-scheduling
+  - Platforms this role must be able to use: Zernio, Notion
+- 🟦 **Meta Posting Specialist**
+  - Its own skills: zernio-social-scheduling
+  - Platforms this role must be able to use: Zernio (Facebook, Instagram)
+- 🟦 **Ads Specialist**
+  - Its own skills: zernio-ads-launch
+  - Platforms this role must be able to use: Zernio + Facebook ad account
+- 🟦 **Product Marketing Analysis Manager (new)**
+  - Its own skills: market-development, zernio-analytics-report (for reference); **ad data collection (Apify), ad strategy**
+  - Platforms this role must be able to use: Apify; Optional: Zernio
+- 🟦 **Planning Lead**
+  - Its own skills: request-ticket-routing, sales-script, academic-columnist, ai-short-drama-director, screenwriter-architect, script-doctor-architect, character-bible-generator
+  - Platforms this role must be able to use: —
+- 🟦 **Short Video Script Writer**
+  - Its own skills: short-video-script, short-video-editing-workflow, prompt-master-short-video, character-bible-generator
+  - Platforms this role must be able to use: Optional: ElevenLabs / your own voice
+- 🟦 **Product Script Writer**
+  - Its own skills: short-video-editing-workflow, product-visual-architect
+  - Platforms this role must be able to use: Optional: Atlas Cloud
+- 🟦 **Storyboard Director**
+  - Its own skills: short-video-editing-workflow, shot-script-director, ai-short-drama-director
+  - Platforms this role must be able to use: —
+- 🟦 **Motion Prompt Engineer**
+  - Its own skills: short-video-editing-workflow, prompt-master-text-to-video, prompt-master-image-to-video, prompt-master-video-continuity
+  - Platforms this role must be able to use: Optional: Atlas Cloud, HeyGen
+- 🟦 **Graphic Designer**
+  - Its own skills: social-knowledge-carousel, product-visual-architect, atlas-post-image
+  - Platforms this role must be able to use: Atlas Cloud
+- 🟦 **Product Page Designer**
+  - Its own skills: ecommerce-detail-page-six-images
+  - Platforms this role must be able to use: An image tool
+- 🟦 **Customer Service Lead**
+  - Its own skills: request-ticket-routing, zernio-inbox-care
+  - Platforms this role must be able to use: Zernio
+- 🟦 **Business Development Specialist**
+  - Its own skills: market-development, sales-script
+  - Platforms this role must be able to use: Optional: Zernio, Google Sheets
+- 🟦 **Business Development Assistant (new)**
+  - Its own skills: lead-finder, outreach-email-draft, follow-up-sequence
+  - Platforms this role must be able to use: Apify, Resend, Notion
+- 🟦 **Finance & Admin Assistant**
+  - Its own skills: finance-admin-basic
+  - Platforms this role must be able to use: Optional: Google Sheets / Supabase
+- 🟦 **(optional) Product Line Team**
+  - Its own skills: market-development
+  - Platforms this role must be able to use: —
+- 🟦 **(optional) Course Designer**
+  - Its own skills: (only the skills for everyone)
+  - Platforms this role must be able to use: —
+
+
+---
+
+## ⭐ 3. Platform → skills that use it (look it up backwards: if you don't connect a platform, which employees switch to manual)
+
+- 🟦 **Zernio**
+  - Number of skills: 7
+  - Skills: comment-keyword-funnel, zernio-social-scheduling, zernio-inbox-care, zernio-analytics-report, zernio-ads-launch, market-development (optional), grokbot-onboarding (mentioned)
+- 🟦 **Supabase**
+  - Number of skills: 5
+  - Skills: social-town-setup, town-register, approval-queue, daily-report, finance-admin-basic (optional)
+- 🟦 **Vercel**
+  - Number of skills: 1
+  - Skills: social-town-setup
+- 🟦 **Notion/Obsidian**
+  - Number of skills: 5
+  - Skills: kb-lookup-writeback, social-writer-workflow, post-registration, marketing-copy-style (optional), (everyone checks the knowledge base)
+- 🟦 **Slack**
+  - Number of skills: 1
+  - Skills: chat-request-intake (optional)
+- 🟦 **Apify**
+  - Number of skills: 2
+  - Skills: threads-controversy-writer (optional), lead-finder (flow 7); ad data collection in flow 11
+- 🟦 **Resend**
+  - Number of skills: 2
+  - Skills: outreach-email-draft (sending), follow-up-sequence
+- 🟦 **Atlas Cloud / images**
+  - Number of skills: 7
+  - Skills: atlas-post-image (flow 5), social-knowledge-carousel, product-visual-architect, ecommerce-detail-page-six-images, the three prompt-master skills (when really generating)
+- 🟦 **HeyGen**
+  - Number of skills: 2
+  - Skills: short-video-editing-workflow (optional), the prompt-master series (optional)
+- 🟦 **Remotion/HyperFrames**
+  - Number of skills: 1
+  - Skills: short-video-editing-workflow (advanced)
+- 🟦 **ElevenLabs**
+  - Number of skills: 1
+  - Skills: short-video-editing-workflow
+- 🟦 **Google Drive / Google Sheets**
+  - Number of skills: 4
+  - Skills: deliverable-handoff, finance-admin-basic, market-development, town-register (backup)
+- 🟦 **Claude, GitHub, Graphify, Three.js**
+  - Number of skills: 0
+  - Skills: None of the 44 skills use them directly; they are optional tools

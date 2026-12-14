@@ -1,0 +1,1 @@
+Please check each employee one by one: do its instructions include every skill name it should have, and are those skills all in the skill library? Make one table: Employee | Number of skills bound | Missing.

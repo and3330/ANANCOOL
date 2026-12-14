@@ -1,0 +1,13 @@
+Claude Code add-on · License and sources
+
+1. This add-on is part of the "Grok Bot Employee Pack · Basic". Its terms of use are the same as the main guide's "License.txt".
+2. The 17 skills in the skills/ folder are the same as those in the main guide's "③ Files for your AI › Other platforms › skills".
+3. The section layout of the employee files in .claude/agents/ (identity and memory, core mission, rules to follow, deliverables, communication style)
+   follows the role file format of the open-source project agency-agents-zh. The content was written by us for this pack's roles; no text from that project was copied.
+   That project is released under the MIT License:
+     agency-agents-zh — https://github.com/jnMetaCode/agency-agents-zh
+     Copyright (c) 2025 Michael Sitarzewski (original English version)
+     Copyright (c) 2026 jnMetaCode (Chinese translation and localization)
+     MIT License
+4. install.sh / install.ps1 are simple copy scripts we wrote ourselves. They only borrow the idea of a "one-line install" and use no code from that project.
+5. How Claude Code is used is based on the official Claude Code documentation: https://code.claude.com/docs

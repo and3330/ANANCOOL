@@ -1,0 +1,1 @@
+I want you to be able to read my Meta ad account. First check: can you see my Meta ad account through Zernio? If not, tell me whether to allow it in Zernio or with which connector, and walk me through it step by step. Never ask me to paste a password or key.

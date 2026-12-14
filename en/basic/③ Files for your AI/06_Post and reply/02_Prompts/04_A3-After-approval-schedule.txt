@@ -1,0 +1,1 @@
+OK, this one is approved. Please have the Scheduler use Zernio to schedule it for [date time] on [platform]. When it's scheduled, report back the content, time and platform as shown in Zernio, and log the post with post-registration.

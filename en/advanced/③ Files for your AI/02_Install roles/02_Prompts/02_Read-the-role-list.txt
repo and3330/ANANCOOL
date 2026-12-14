@@ -1,0 +1,1 @@
+Please read 03_Roles/00_Role list.md. Use my company profile to decide which platform teams to create, and ask me first whether I want the optional roles. First show me the final list of employees and the total number. Start only after I say "OK".

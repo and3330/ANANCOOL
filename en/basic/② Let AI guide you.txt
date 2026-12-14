@@ -1,0 +1,33 @@
+Read AI-guide-me.md and walk me through it one step at a time.
+
+↑ Copy the line above and paste it to your AI.
+
+Before you start, read page 3 of the PDF ①: "Check you can use it".
+
+[Using Grok Bot]
+Drag the whole zip into the chat window.
+Paste the first line.
+
+[Using Claude Code]
+Open "③ Files for your AI › Claude Code add-on"
+and follow "Install guide.md" in it.
+(First time? Install Claude Code first by following the official guide:
+  https://code.claude.com/docs/en/quickstart )
+
+[Using Codex]
+Open a terminal in the "③ Files for your AI" folder.
+Type codex and press Enter.
+Paste the first line.
+(First time? Install it first by following the official guide:
+  https://learn.chatgpt.com/docs/codex/cli )
+
+[Don't want to use AI]
+Open "① Start here (picture guide).pdf"
+and follow it page by page.
+
+
+Your AI teaches you one step at a time.
+It only moves on after you reply "done".
+Never paste keys or passwords into the chat.
+
+By using this pack, you agree to the license (in ③).

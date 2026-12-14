@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "ask": [
+      "mcp__zernio__*",
+      "mcp__atlascloud__*"
+    ]
+  }
+}

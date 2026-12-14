@@ -1,0 +1,1 @@
+Please read the role list. Use my company profile to decide which platform teams to create. First show me the final list of employees and the total number. Start only after I say "OK".

@@ -1,0 +1,1 @@
+腳本確認。請分鏡導演用 shot-script-director 做分鏡表，每一鏡寫清楚：秒數、畫面、角色情緒、這一鏡在做什麼（動作／要表達的重點）、字幕、口白。有角色的話，用 character-bible-generator 先定好角色樣子讓每鏡一致；需要更精細的戲劇感，可以用 ai-short-drama-director。最後註明：哪幾鏡需要 AI 生成畫面、哪幾鏡用現有素材或文字畫面就好。

@@ -1,0 +1,1 @@
+Please have the Inbox Manager use comment-keyword-funnel to design a rule: when someone comments "[keyword]" on [post], automatically send them a message with [content]. Give me the rule as a draft first. Turn it on only after I approve.

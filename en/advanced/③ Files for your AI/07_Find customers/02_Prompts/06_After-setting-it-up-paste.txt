@@ -1,0 +1,1 @@
+Please use Resend to send the sales emails I just approved, from my verified domain. Before sending, list: sender, recipient, subject, and how many emails have already been sent today. If it would go over 100 a day, stop and tell me. When done, report the sending status of each email, and change their status on the list to "Sent" with the date sent.

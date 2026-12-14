@@ -1,0 +1,1 @@
+分鏡裡標「需要 AI 生成」的鏡頭，請動態提示詞工程師用 prompt-master-text-to-video（或 prompt-master-image-to-video、prompt-master-video-continuity）寫成影片生成提示詞，一鏡一段，跟分鏡編號對上。只寫提示詞，生成前先告訴我要用哪個工具、大概花多少，我同意才生成。

@@ -1,0 +1,13 @@
+Claude Code 補充包・授權與來源說明
+
+1. 本補充包是「Grok Bot 員工包・初階版」的一部分，使用條款與主教學的「授權條款.txt」相同。
+2. skills/ 資料夾裡的 17 個技能，與主教學「③ 給AI讀的資料 › 其他平台怎麼用 › skills」內容相同。
+3. .claude/agents/ 裡的員工檔，章節編排（你的身份與記憶、核心使命、必須遵守的規則、交付成果、溝通風格）
+   參考了開源專案 agency-agents-zh 的角色檔格式。內容是我們依本員工包的角色重新撰寫，沒有複製該專案的文字。
+   該專案以 MIT 授權釋出：
+     agency-agents-zh — https://github.com/jnMetaCode/agency-agents-zh
+     Copyright (c) 2025 Michael Sitarzewski (original English version)
+     Copyright (c) 2026 jnMetaCode (Chinese translation and localization)
+     MIT License
+4. install.sh / install.ps1 是我們自己撰寫的簡單複製腳本，只參考「一行安裝」的想法，沒有使用該專案的程式碼。
+5. Claude Code 的用法依據 Claude Code 官方文件：https://code.claude.com/docs

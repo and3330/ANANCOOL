@@ -1,0 +1,1 @@
+General Manager, please have the Inbox Manager use Zernio to read the comments and messages from the last 24 hours on [platform], and list them: who, what they said, whether to reply, and how urgent it is. Don't reply to any of them yet.

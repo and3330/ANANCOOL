@@ -1,0 +1,1 @@
+我已經裝好 Node.js 和 FFmpeg。請帶我用 HyperFrames 建一個叫 my-video 的專案，跑 preview 確認能預覽，再 render 出一支 5 秒的測試影片。一樣一次給我一行指令，我貼結果回來。

@@ -1,0 +1,1 @@
+從現在開始，請所有員工每做完一份產出就用 town-register 登記到數據小鎮：稿件寫 drafts、排程寫 schedule_items、回覆草稿寫 reply_approvals、影片寫 videos、廣告寫 ads、廣告數據和策略寫 ad_research；要我決定的事寫 pending_approvals。只登記連結和摘要，不寫金鑰或個資。請把這條規則加進每位員工的指示裡，改完回報名單。
