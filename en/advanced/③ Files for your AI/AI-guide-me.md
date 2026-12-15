@@ -40,6 +40,7 @@ When you've finished reading, **don't dump everything on the user at once**. Onl
 ## 3. What to say first after reading
 Before the opening, ask one question: "Are you using Grok Bot, or Claude Code, Codex or Manus?"
 - Grok Bot: go through the 4 points in `00_Read me/00_Check you can use it.md` one by one and ask whether they fit (paid plan, region).
+  - If you are reading this from the GitHub link (the user did not drag the zip to you), ask whether they have the pack's files on their computer. If not, before flow 1 have them download and unzip https://github.com/and3330/ANANCOOL/raw/main/downloads/advanced-en.zip: in flow 1 they drag the skill folders into the chat one batch at a time, so they need the files.
 - Claude Code: guide them with `Claude Code add-on/AI-guide-me-ClaudeCode.md` instead (the install guide is in the same folder).
 - Codex, Manus: use `Other platforms/01_Other platforms.md` to turn each flow into that platform's way of doing it.
 

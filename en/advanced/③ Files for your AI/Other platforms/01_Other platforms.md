@@ -11,7 +11,7 @@ Each folder is one skill. The folder name is the skill name, so **you don't need
 
 ### Using Claude Code (follow the add-on)
 1. Install and sign in by following the official guide: https://code.claude.com/docs/en/quickstart
-2. Open "③ Files for your AI › Claude Code add-on › Install guide.md" and follow it step by step. The add-on has: 44 skills, 27 employee files (subagents), the General Manager instructions (CLAUDE.md), folders for job tickets and drafts, and a setting that makes Claude Code ask you every time before it uses Zernio, Atlas Cloud or Resend.
+2. Open "③ Files for your AI › Claude Code add-on › Install guide.md" and follow it step by step. The add-on has: 44 skills, 25 employee files (subagents, plus 2 optional ones in `Unused employees/`), the General Manager instructions (CLAUDE.md), folders for job tickets and drafts, and a setting that makes Claude Code ask you every time before it uses Zernio, Atlas Cloud or Resend.
 3. If you want the AI to guide you: open Claude Code in the add-on folder and paste "Read AI-guide-me-ClaudeCode.md and walk me through it one step at a time."
 4. If you only want the skills, not the employees: copy every folder inside the add-on's "skills" into `~/.claude/skills/` on your computer (every project can use them), or into a project's `.claude/skills/`.
 5. Check they are installed: ask Claude Code "What skills are available?" and you should see the skill names. You can also type `/skill-name` to call one directly.

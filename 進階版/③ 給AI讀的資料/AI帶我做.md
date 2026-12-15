@@ -40,6 +40,7 @@
 ## 三、讀完後的第一句話
 開場白之前，先問一句：「你用的是 Grok Bot，還是 Claude Code、Codex、Manus？」
 - Grok Bot：照 `00_讀我/00_先確認你能用.md` 的 4 點，一點一點問他有沒有符合（付費方案、地區）。
+  - 如果你是從 GitHub 網址讀到這份（使用者沒有把 zip 拖給你），先問他電腦裡有沒有這包檔案。沒有的話，在流程 1 之前請他到 https://github.com/and3330/ANANCOOL/raw/main/downloads/advanced-zh.zip 下載 zip 並解壓縮：流程 1 要把技能資料夾一批一批拖進對話框，手上要有檔案才拖得進來。
 - Claude Code：改照 `Claude Code 補充包/AI帶我做-ClaudeCode.md` 帶（安裝說明在同一個資料夾）。
 - Codex、Manus：照 `其他平台怎麼用/01_其他平台怎麼用.md`，把每個流程換成那個平台的做法。
 
