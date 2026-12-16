@@ -6,19 +6,15 @@
 
 ---
 
-## 用 Grok Bot 安裝（兩步）
+## 一句話安裝（貼給你的 Grok Bot）
 
-**第 1 步：先把檔案下載到你的電腦。** 點這個連結下載 zip，下載後解壓縮（在檔案上按右鍵，選「解壓縮」或「全部解壓縮」）：
-
-https://github.com/and3330/ANANCOOL/raw/main/downloads/advanced-zh.zip
-
-> 為什麼要下載？流程 1 裝技能時，要把技能資料夾一批一批拖進 Grok Bot 的對話框。只貼網址的話，你手上沒有資料夾可以拖。
-
-**第 2 步：把下面這句整段複製，貼給你的 Grok Bot。** 它會讀這個儲存庫裡的教學，從流程 0 開始一次帶你做一步。（也可以照解壓出來的「② 交給AI帶你做.txt」，直接把整個 zip 拖進對話框。）
+把下面這句**整段複製**，貼給你的 Grok Bot。它會讀這個儲存庫裡的教學，從流程 0 開始一次帶你做一步。裝技能時，Grok Bot 會直接到這個儲存庫讀技能檔，**不用下載任何檔案**。
 
 ```
 請到 https://github.com/and3330/ANANCOOL 讀取「進階版/③ 給AI讀的資料/AI帶我做.md」，照著一步一步帶我安裝員工包。
 ```
+
+> 想用拖檔案的方式裝也可以：下載 `downloads/advanced-zh.zip` 解壓縮，照裡面的「② 交給AI帶你做.txt」做。
 
 > 金鑰、密碼、驗證碼不要貼進聊天。註冊、付款、發文這些事，AI 會停下來讓你自己做。
 
@@ -41,7 +37,7 @@ claude                                   # 或 codex
 ```
 
 - 入口檔是 `③ 給AI讀的資料/AI帶我做.md`。同一個資料夾裡的 `AGENTS.md`、`CLAUDE.md` 也都指向它，AI 打開資料夾就會知道從哪裡開始。
-- 用 Grok Bot 以外的平台，一樣要先 `git clone`（或下載上面的 zip 解壓縮），電腦裡才有檔案。
+- 用 Claude Code、Codex 要先 `git clone`（上面那幾行），電腦裡才有檔案；不用另外下載 zip。
 - 用 Claude Code：另外看 `③ 給AI讀的資料/Claude Code 補充包/安裝說明.md`，AI 會照 `Claude Code 補充包/AI帶我做-ClaudeCode.md` 帶你。
 - 用 Codex、Manus 等其他平台：看 `③ 給AI讀的資料/其他平台怎麼用/01_其他平台怎麼用.md`。
 - 不想用 AI：打開 `進階版/① 先看我（圖文教學）.pdf`，一頁一頁照著做。
@@ -76,16 +72,14 @@ claude                                   # 或 codex
 
 **Grok Bot AI Employee Pack (Full edition) v1.6** — skills, roles and step-by-step guides that turn your own Grok Bot into a team of AI employees. Everything is shown to you as a draft first; nothing is sent until you approve.
 
-**Install with Grok Bot (two steps)**
-
-1. Download the zip and unzip it on your computer: https://github.com/and3330/ANANCOOL/raw/main/downloads/advanced-en.zip
-   You need the files on your computer: in flow 1 you drag the skill folders into the Grok Bot chat one batch at a time.
-2. Paste this to your Grok Bot (or, as "② Let AI guide you.txt" says, drag the whole zip into the chat):
+**One-line install** — paste this to your Grok Bot. When installing skills, Grok Bot reads the skill files straight from this repository, so you don't need to download anything:
 
 ```
 Please go to https://github.com/and3330/ANANCOOL, read "en/advanced/③ Files for your AI/AI-guide-me.md", and walk me through installing the employee pack one step at a time.
 ```
 
 **Claude Code / Codex / other AIs:** `git clone https://github.com/and3330/ANANCOOL.git`, open a terminal in `en/advanced/③ Files for your AI`, start `claude` or `codex`, and say: `Read AI-guide-me.md and walk me through it one step at a time.` Claude Code users should also see `Claude Code add-on/`.
+
+Prefer dragging files in? Download `downloads/advanced-en.zip`, unzip it and follow "② Let AI guide you.txt".
 
 Never paste API keys, passwords or verification codes into the chat.

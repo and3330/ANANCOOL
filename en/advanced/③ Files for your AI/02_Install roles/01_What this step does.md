@@ -43,6 +43,8 @@ Before you create any employees, please ask me 5 questions: what my business is 
 
 **② Drag `03_Roles/00_Role list.md` into the chat box and paste**
 
+> No files on your computer (only the GitHub link)? No need to drag. In the message below, replace the file name with "this URL: https://raw.githubusercontent.com/and3330/ANANCOOL/main/en/advanced/%E2%91%A2%20Files%20for%20your%20AI/02_Install%20roles/03_Roles/00_Role%20list.md" and paste it.
+
 📋 **Copy all of this (part 2)** (also saved as `02_Prompts/02_Read-the-role-list.txt`)
 
 ```

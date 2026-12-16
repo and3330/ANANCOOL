@@ -1,0 +1,1 @@
+Please read batch N from the list and save it as skills, then list the names and the number saved, and any URLs you couldn't read.

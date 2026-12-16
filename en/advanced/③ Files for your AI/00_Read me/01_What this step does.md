@@ -23,7 +23,7 @@ Don't want to read page by page? Hand it to your AI. It reads everything, starts
 Read AI-guide-me.md and walk me through it one step at a time.
 ```
 
-- **Grok Bot**: Drag the whole zip into the Grok Bot chat window, then paste the line above.
+- **Grok Bot**: Drag the whole zip into the Grok Bot chat window, then paste the line above. If you only have the GitHub link and no zip, paste this line instead; no download needed: `Please go to https://github.com/and3330/ANANCOOL, read "en/advanced/③ Files for your AI/AI-guide-me.md", and walk me through installing the employee pack one step at a time.`
 - **Claude Code / Codex**: First install and sign in by following the official guide (Claude Code: https://code.claude.com/docs/en/quickstart ; Codex: https://learn.chatgpt.com/docs/codex/cli ). Unzip the file, open the "Grok Bot Employee Pack - Advanced" folder, open a terminal in the "③ Files for your AI" folder, type `claude` or `codex`, press Enter, then paste the line above.
 - **No AI**: Open "① Start here (picture guide).pdf" and follow it page by page.
 

@@ -34,6 +34,8 @@ It tells each employee "which skills you are responsible for", and checks that t
 
 **① Drag `03_Skill-role map.md` into the chat box and paste**
 
+> No files on your computer (only the GitHub link)? No need to drag. In the message below, replace the file name with "this URL: https://raw.githubusercontent.com/and3330/ANANCOOL/main/en/advanced/%E2%91%A2%20Files%20for%20your%20AI/03_Bind%20skills%20and%20roles/03_Skill-role%20map.md" and paste it.
+
 📋 **Copy all of this (part 1)** (also saved as `02_Prompts/01_Bind-the-skills.txt`)
 
 ```
